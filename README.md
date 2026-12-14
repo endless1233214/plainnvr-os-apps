@@ -68,3 +68,7 @@ verify the manifest and image digest before starting it.
 
 The catalog and included code are licensed under AGPL-3.0-or-later, except for
 third-party components named in their own notices.
+
+## Support Development
+
+If you find this project useful and would like to support continued independent development, you can [buy me a coffee](https://buymeacoffee.com/endlessdev). Support is entirely optional.
